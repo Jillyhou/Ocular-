@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# macOS
+.DS_Store
+
+# ocular runtime data — model file, logs, personal state.
+# These are user-specific and must never be committed.
+*.task
+*.task.tmp
+logs/
+personal_state.json
